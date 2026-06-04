@@ -138,7 +138,6 @@ function buildcopy() {
     'app/images/**/*.*',
     '!app/images/src/**/*',
     'app/fonts/**/*',
-    'app/admin/**/*', // folder admin css
     'app/pdf/**/*', // folder with pdf documents
     'app/phpmailer/**/*', // folder phpmailer
   ], { base: 'app/', encoding: false })

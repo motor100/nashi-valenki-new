@@ -32,6 +32,8 @@
     "gulp-rsync": "0.1.0",
     "gulp-sass": "^6.0.1",
     "gulp-sass-glob": "^1.1.0",
+    "gulp-svg-sprite": "^2.0.3",
+    "gulp-svgmin": "^4.1.0",
     "imagemin": "^9.0.0",
     "imagemin-mozjpeg": "^10.0.0",
     "imagemin-pngquant": "^10.0.0",

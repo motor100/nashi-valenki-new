@@ -25,6 +25,9 @@ import fs               from 'fs-extra'
 import concat           from 'gulp-concat'
 import rsync            from 'gulp-rsync'
 import {deleteAsync}    from 'del'
+// Импортируем плагины для SVG-спрайта
+import svgmin           from 'gulp-svgmin'
+import svgSprite        from 'gulp-svg-sprite'
 
 function browsersync() {
   browserSync.init({
@@ -144,6 +147,40 @@ function buildcopy() {
   .pipe(dest('dist'))
 }
 
+// Функция сборки SVG-спрайта с новым синтаксисом SVGO
+function sprite() {
+  return src('app/images/src/icons/**/*.svg')
+    .pipe(svgmin({
+      plugins: [
+        {
+          name: 'preset-default',
+          params: {
+            overrides: {
+              // Предотвращаем удаление viewBox (важно для адаптивности иконок)
+              removeViewBox: false, 
+            },
+          },
+        },
+        {
+          name: 'removeAttrs',
+          params: {
+            // Удаляем жесткие цвета, стили и классы графических редакторов
+            attrs: '(fill|stroke|id|class|style|data-name)' 
+          }
+        }
+      ]
+    }))
+    .pipe(svgSprite({
+      mode: {
+        symbol: {
+          sprite: '../sprite.svg' // Файл будет создан по пути app/images/dist/sprite.svg
+        }
+      }
+    }))
+    .pipe(dest('app/images/dist/'))
+    .pipe(browserSync.stream())
+}
+
 async function buildhtml() {
   // let includes = new ssi('app/', 'dist/', '/**/*.html')
   // includes.compile()
@@ -174,11 +211,12 @@ function startwatch() {
   watch([`app/styles/${preprocessor}/**/*`], { usePolling: true }, styles)
   watch(['app/js/**/*.js', '!app/js/**/*.min.js'], { usePolling: true }, scripts)
   watch(['app/images/src/**/*'], { usePolling: true }, images)
+  watch(['app/images/src/icons/**/*.svg'], { usePolling: true }, sprite) // Наблюдаем за SVG-иконками
   watch([`app/**/*.{${fileswatch}}`], { usePolling: true }).on('change', browserSync.reload)
 }
 
-export { scripts, styles, images, deploy }
-export let assets = series(scripts, styles, images)
-export let build = series(cleandist, images, scripts, styles, buildcopy, buildhtml)
+export { scripts, styles, images, sprite, deploy }
+export let assets = series(scripts, styles, images, sprite)
+export let build = series(cleandist, images, sprite, scripts, styles, buildcopy, buildhtml)
 
-export default series(scripts, styles, images, parallel(browsersync, startwatch))
+export default series(scripts, styles, images, sprite, parallel(browsersync, startwatch))

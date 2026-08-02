@@ -15,21 +15,24 @@ $systemfont: -apple-system, BlinkMacSystemFont, Arial, sans-serif; // System Fon
 @import 'node_modules/swiper/swiper-bundle.min'; // Swiper bundle
 
 // FONTS LOAD SECTION
-
-/*
 @mixin font($fname, $fstyle, $fweight, $furl) {
   @font-face {
     font-family: $fname;
     font-style: $fstyle;
     font-weight: $fweight;
-    src: url($furl) format("truetype");
+    // Safari требует кавычки внутри url() и формата
+    src: url('#{$furl}') format('woff2'); 
+    font-display: swap; // Позволяет тексту отображаться мгновенно
   }
 }
 
-@include font('Manrope-Light', italic, 400, '../fonts/Manrope-Light.ttf');
-@include font('Manrope-Regular', italic, 400, '../fonts/Manrope-Regular.ttf');
-@include font('Monomakh', italic, 400, '../fonts/Monomakh-Regular.ttf');
-*/
+// 1. Объединяем Manrope в одно семейство 'Manrope', разделяя по font-weight
+// 2. Меняем italic на normal
+@include font('Manrope', normal, 300, '../fonts/Manrope-Light.woff2');
+@include font('Manrope', normal, 400, '../fonts/Manrope-Regular.woff2');
+
+// Подключаем Monomakh
+@include font('Monomakh', normal, 400, '../fonts/Monomakh-Regular.woff2');
 
 // GENERAL CSS SETTINGS
 * {

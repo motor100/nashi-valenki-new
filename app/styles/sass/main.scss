@@ -61,9 +61,10 @@ p {
 .section-title {
   margin: 0 0 40px 0;
   font-size: 48px;
-  font-family: 'Monomakh';
+  font-family: 'Monomakh', serif;
   color: config.$textcolor;
   line-height: 1;
+  font-weight: 400;
 }
 .secondary-btn {
   display: flex;
@@ -78,7 +79,7 @@ p {
   align-items: center;
   transition: border-color .3s;
   .secondary-btn__text {
-    font-family: 'Monomakh';
+    font-family: 'Monomakh', serif;
     font-size: 28px;
     color: config.$beigecolor;
     transition: color .3s;
@@ -101,6 +102,48 @@ p {
 .secondary-btn:hover .secondary-btn__image path {
   fill: config.$redcolor;
 }
+.svg-icon {
+  width: 100%;
+  height: 100%;
+}
+.heart-icon {
+  width: 300px;
+  height: 150px;
+}
+.rhomb-icon {
+  width: 34px;
+  height: 34px;
+}
+.menu-item-icon {
+  width: 25px;
+  height: 25px;
+}
+.social-icon {
+  width: 32px;
+  height: 32px;
+}
+.rr-btn .red-rhomb-icon {
+  fill: config.$redcolor;
+}
+.rr-btn:hover .red-rhomb-icon {
+  fill: config.$bluecolor;
+}
+
+
+// Базовый сброс для всех SVG из спрайта
+svg[class*="-icon"], svg.svg-icon {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0; // Защита от сжатия во flex-контейнерах
+  transition: fill 0.3s ease, stroke 0.3s ease;
+  
+  // Ключевое свойство: заставляет SVG пути слушаться стилей fill/stroke из CSS
+  path, rect, circle {
+    fill: inherit;
+    stroke: inherit;
+    transition: fill 0.3s ease, stroke 0.3s ease;
+  }
+}
 
 // Белый фон красный текст и узор
 .white-booking-btn {
@@ -115,7 +158,7 @@ p {
   align-items: center;
   background-color: config.$whitecolor;
   .white-booking-btn__text {
-    font-family: 'Monomakh';
+    font-family: 'Monomakh', serif;
     font-size: 28px;
     color: config.$redcolor;
     transition: color .3s;
@@ -148,7 +191,7 @@ p {
   align-items: center;
   transition: background-color .3s;
   .red-booking-btn__text {
-    font-family: 'Monomakh';
+    font-family: 'Monomakh', serif;
     font-size: 20px;
     color: config.$beigecolor;
   }
@@ -186,7 +229,7 @@ p {
   gap: 10px;
   align-items: center;
   .upper-title__text {
-    font-family: 'Monomakh';
+    font-family: 'Monomakh', serif;
     font-size: 32px;
     color: config.$redcolor;
   }
@@ -204,7 +247,7 @@ p {
     padding: 0 20px;
   }
   .valenki-menu-item__link {
-    font-family: 'Monomakh';
+    font-family: 'Monomakh', serif;
     font-size: 22px;
     color: config.$textcolor;
     transition: color .3s;
@@ -267,7 +310,7 @@ p {
     align-items: center;
     transition: border-color .3s;
     .header-booking-btn__text {
-      font-family: 'Monomakh';
+      font-family: 'Monomakh', serif;
       font-size: 20px;
       color: config.$redcolor;
       transition: color .3s;
@@ -318,7 +361,7 @@ p {
   .main-title {
     margin: 0 0 60px 0;
     font-size: 68px;
-    font-family: 'Monomakh';
+    font-family: 'Monomakh', serif;
     color: config.$beigecolor;
     line-height: 1;
     font-weight: 400;
@@ -333,7 +376,13 @@ p {
     left: 0;
     width: 100%;
     height: 100%;
-    z-index: 0;
+    z-index: -1;
+  }
+  .view-more-btn .view-more-white-rhomb {
+    fill: config.$whitecolor;
+  }
+  .view-more-btn:hover .view-more-white-rhomb {
+    fill: config.$redcolor;
   }
 }
 
@@ -370,13 +419,13 @@ p {
     justify-content: space-between;
   }
   .description-advantages .description-advantages-item__number {
-    font-family: 'Monomakh';
+    font-family: 'Monomakh', serif;
     font-size: 48px;
     color: config.$redcolor;
     line-height: 1;
   }
   .description-advantages .description-advantages-item__text {
-    font-family: 'Monomakh';
+    font-family: 'Monomakh', serif;
     font-size: 24px;
     color: config.$redcolor;
   }
@@ -441,11 +490,23 @@ p {
   }
   .menu-item .menu-item__title {
     margin-bottom: 40px;
-    font-family: 'Monomakh';
+    font-family: 'Monomakh', serif;
     font-size: 32px;
     color: config.$textcolor;
     text-align: center;
     transition: color .3s;
+  }
+  // Стилизуем саму ссылку, которая растянет кликабельную зону
+  .stretched-link {
+    &::after {
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      z-index: 1; // Поднимает кликабельную зону над картинками
+      content: "";
+    }
   }
   .menu-btn {
     display: flex;
@@ -462,14 +523,10 @@ p {
     align-items: center;
     transition: border-color .3s;
     .menu-btn__text {
-      font-family: 'Monomakh';
+      font-family: 'Monomakh', serif;
       font-size: 20px;
       color: config.$textcolor;
       transition: color .3s;
-    }
-    svg path {
-      fill: config.$textcolor;
-      transition: fill .3s;
     }
   }
   .menu-item:hover {
@@ -484,7 +541,10 @@ p {
   .menu-item:hover .menu-btn {
     border-color: config.$redcolor;
   }
-  .menu-item:hover svg path {
+  .menu-btn .menu-item-icon {
+    fill: config.$textcolor;
+  }
+  .menu-btn:hover .menu-item-icon {
     fill: config.$redcolor;
   }
   .bg-big-rhomb {
@@ -543,7 +603,7 @@ p {
   }
   .booking-section-title {
     margin-bottom: 10px;
-    font-family: 'Monomakh';
+    font-family: 'Monomakh', serif;
     font-size: 48px;
     color: config.$redcolor;
     line-height: 1;
@@ -589,6 +649,7 @@ p {
     object-fit: cover;
   }
 }
+
 
 .swiper-button-next,
 .swiper-button-prev {
@@ -658,6 +719,7 @@ p {
   display: none;
 }
 
+
 // Special offer section
 .special-offer-section {
   .white-frame {
@@ -691,12 +753,12 @@ p {
     justify-content: space-between;
   }
   .special-offer-item-wide .special-offer-item__day {
-    font-family: 'Monomakh';
+    font-family: 'Monomakh', serif;
     font-size: 32px;
     line-height: 1;
   }
   .special-offer-item-wide .special-offer-item__time {
-    font-family: 'Monomakh';
+    font-family: 'Monomakh', serif;
     font-size: 24px;
     line-height: 1;
   }
@@ -709,12 +771,12 @@ p {
     margin-bottom: 40px;
   }
   .special-offer-item-narrow .special-offer-item__day {
-    font-family: 'Monomakh';
+    font-family: 'Monomakh', serif;
     font-size: 24px;
     line-height: 1;
   }
   .special-offer-item-narrow .special-offer-item__time {
-    font-family: 'Monomakh';
+    font-family: 'Monomakh', serif;
     font-size: 18px;
     line-height: 1;
   }
@@ -732,12 +794,12 @@ p {
     justify-content: space-between;
   }
   .special-offer-item__title {
-    font-family: 'Monomakh';
+    font-family: 'Monomakh', serif;
     font-size: 30px;
     line-height: 1;
   }
   .special-offer-item__price {
-    font-family: 'Monomakh';
+    font-family: 'Monomakh', serif;
     font-size: 28px;
     color: config.$bluecolor;
     line-height: 1;
@@ -792,12 +854,12 @@ p {
     flex-wrap: wrap;
   }
   .contacts-item__title {
-    font-family: 'Monomakh';
+    font-family: 'Monomakh', serif;
     font-size: 48px;
     color: config.$redcolor;
   }
   .contacts-item__text {
-    font-family: 'Monomakh';
+    font-family: 'Monomakh', serif;
     font-size: 24px;
     color: config.$textcolor;
     text-decoration: none;
@@ -812,7 +874,7 @@ p {
     justify-content: center;
     align-items: center;
     .booking-btn__text {
-      font-family: 'Monomakh';
+      font-family: 'Monomakh', serif;
       font-size: 20px;
       color: config.$whitecolor;
     }
@@ -881,7 +943,7 @@ p {
   }
   .footer-authors .author a {
     margin-bottom: 10px;
-    font-family: 'Monomakh';
+    font-family: 'Monomakh', serif;
     font-size: 14px;
     color: config.$bluecolor;
     line-height: 1;
@@ -1001,7 +1063,7 @@ p {
   .label {
     display: block;
     margin: 0 0 10px 0;
-    font-family: 'Monomakh';
+    font-family: 'Monomakh', serif;
     font-size: 20px;
     line-height: 1;
   }
@@ -1012,7 +1074,7 @@ p {
     padding: 10px 20px;
     border: none;
     border-radius: 30px;
-    font-family: 'Monomakh';
+    font-family: 'Monomakh', serif;
     font-size: 18px;
     line-height: 1;
     color: config.$textcolor;
@@ -1142,7 +1204,7 @@ p {
     color: config.$bluecolor;
   }
   .we-use-cookie-close__text {
-    font-family: 'Monomakh';
+    font-family: 'Monomakh', serif;
     font-size: 18px;
     line-height: 1;
   }
@@ -1209,7 +1271,7 @@ p {
 .main-section-404 {
   background-image: url(../images/dist/404.jpg);
   .main-title-404 {
-    font-family: 'Monomakh';
+    font-family: 'Monomakh', serif;
     font-size: 100px;
     color: config.$bluecolor;
     line-height: 1.1;
@@ -1217,7 +1279,7 @@ p {
   }
   .main-subtitle-404 {
     margin-bottom: 40px;
-    font-family: 'Monomakh';
+    font-family: 'Monomakh', serif;
     font-size: 64px;
     color: config.$beigecolor;
     line-height: 1.1;

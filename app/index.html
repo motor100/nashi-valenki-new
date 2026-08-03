@@ -217,17 +217,19 @@
 
         <div class="menu-section-slider hidden-desktop">
           <div class="swiper-button-next">
-            <svg viewBox="0 0 124 70" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path class="arrow-left" d="M46 12C45.6418 24.5441 35.9987 34.6255 24 35C35.9987 35.3745 45.6418 45.4559 46 58" stroke-width="2" stroke-linecap="round"/>
-              <rect class="line-left" width="100" height="2" rx="1" transform="matrix(-1 0 0 1 124 34)"/>
-              <rect class="round" opacity="0.2" x="-0.5" y="0.5" width="69" height="69" rx="34.5" transform="matrix(-1 0 0 1 69 0)"/>
+            <svg class="svg-icon svg-normal">
+              <use xlink:href="images/dist/sprite.svg#swiper-arrow"></use>
             </svg>
+            <svg class="svg-icon svg-hover">
+              <use xlink:href="images/dist/sprite.svg#swiper-arrow-hover"></use>
+            </svg>            
           </div>
           <div class="swiper-button-prev">
-            <svg viewBox="0 0 124 70" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path class="arrow-left" d="M46 12C45.6418 24.5441 35.9987 34.6255 24 35C35.9987 35.3745 45.6418 45.4559 46 58" stroke-width="2" stroke-linecap="round"/>
-              <rect class="line-left" width="100" height="2" rx="1" transform="matrix(-1 0 0 1 124 34)"/>
-              <rect class="round" opacity="0.2" x="-0.5" y="0.5" width="69" height="69" rx="34.5" transform="matrix(-1 0 0 1 69 0)"/>
+            <svg class="svg-icon svg-normal">
+              <use xlink:href="images/dist/sprite.svg#swiper-arrow"></use>
+            </svg>
+            <svg class="svg-icon svg-hover">
+              <use xlink:href="images/dist/sprite.svg#swiper-arrow-hover"></use>
             </svg>
           </div>
           <div class="menu-slider swiper">
@@ -340,19 +342,21 @@
         <h2 class="section-title">Интерьер ресторана Валенки</h2>
         <div class="interior-section-slider">
           <div class="swiper-button-next">
-            <svg viewBox="0 0 124 70" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect class="round" opacity="0.2" x="-0.5" y="0.5" width="69" height="69" rx="34.5" transform="matrix(-1 0 0 1 123 0)"/>
-              <path class="line-right" d="M78 58C78.3583 45.4559 88.0013 35.3745 100 35C88.0013 34.6255 78.3583 24.5441 78 12" stroke-width="2" stroke-linecap="round"/>
-              <rect class="arrow-right" width="100" height="2" rx="1" transform="matrix(1 -8.74228e-08 -8.74228e-08 -1 7.62939e-06 36)"/>
+            <svg class="svg-icon svg-normal">
+              <use xlink:href="images/dist/sprite.svg#swiper-arrow"></use>
+            </svg>
+            <svg class="svg-icon svg-hover">
+              <use xlink:href="images/dist/sprite.svg#swiper-arrow-hover"></use>
             </svg>
           </div>
           <div class="swiper-button-prev">
-            <svg viewBox="0 0 124 70" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path class="arrow-left" d="M46 12C45.6418 24.5441 35.9987 34.6255 24 35C35.9987 35.3745 45.6418 45.4559 46 58" stroke-width="2" stroke-linecap="round"/>
-              <rect class="line-left" width="100" height="2" rx="1" transform="matrix(-1 0 0 1 124 34)"/>
-              <rect class="round" opacity="0.2" x="-0.5" y="0.5" width="69" height="69" rx="34.5" transform="matrix(-1 0 0 1 69 0)"/>
+            <svg class="svg-icon svg-normal">
+              <use xlink:href="images/dist/sprite.svg#swiper-arrow"></use>
             </svg>
-          </div>
+            <svg class="svg-icon svg-hover">
+              <use xlink:href="images/dist/sprite.svg#swiper-arrow-hover"></use>
+            </svg>
+          </div>          
           <div class="interior-slider swiper">
             <div class="swiper-wrapper">
               <div class="interior-slider-item swiper-slide">
@@ -736,12 +740,12 @@
             </div>
           </div>
           <div class="agreement-text">
-            <input type="checkbox" name="checkbox-read" class="custom-checkbox js-required-checkbox" id="checkbox-read-callback-modal" required onchange="document.getElementById('callback-modal-submit-btn').disabled = !this.checked;">
+            <input type="checkbox" name="checkbox-read" class="custom-checkbox js-required-checkbox" id="checkbox-read-callback-modal" required>
             <label for="checkbox-read-callback-modal" class="custom-checkbox-label"></label>
             <span class="checkbox-text">Ознакомлен с <a href="pdf/politika-obrabotki-personalnyh-dannyh.pdf" class="privacy-policy-link" target="_blank">политикой конфиденциальности</a></span>
           </div>
           <div class="agreement-text">
-            <input type="checkbox" name="checkbox-agree" class="custom-checkbox js-required-checkbox" id="checkbox-agree-callback-modal" required onchange="document.getElementById('callback-modal-submit-btn').disabled = !this.checked;">
+            <input type="checkbox" name="checkbox-agree" class="custom-checkbox js-required-checkbox" id="checkbox-agree-callback-modal" required>
             <label for="checkbox-agree-callback-modal" class="custom-checkbox-label"></label>
             <span class="checkbox-text">Согласен на <a href="pdf/soglasie-na-obrabotku-personalnyh-dannyh.pdf" class="agreement-link" target="_blank">обработку персональных данных</a></span>
           </div>

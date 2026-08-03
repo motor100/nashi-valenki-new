@@ -2,6 +2,8 @@
 
 button:disabled {
   background-color: grey !important;
+  cursor: not-allowed !important; // Показывает иконку запрета при наведении
+  opacity: 0.6;                  // Делает кнопку визуально приглушенной
 }
 img {
   border-style: none;
@@ -650,7 +652,7 @@ svg[class*="-icon"], svg.svg-icon {
   }
 }
 
-
+/*
 .swiper-button-next,
 .swiper-button-prev {
   top: -90px;
@@ -670,10 +672,18 @@ svg[class*="-icon"], svg.svg-icon {
   content: '';
   display: none;
 }
+// Стало (исправленный вариант):
+.swiper-button-next svg,
+.swiper-button-prev svg {
+  fill: none;                  // Оставляем контейнер без общей заливки
+  stroke: config.$textcolor;   // ВАЖНО: Задаем базовый цвет линий для наследования!
+}
+/*
 .swiper-button-next svg,
 .swiper-button-prev svg {
   fill: none;
 }
+
 .swiper-button-next svg .round,
 .swiper-button-prev svg .round {
   stroke: config.$textcolor;
@@ -714,11 +724,177 @@ svg[class*="-icon"], svg.svg-icon {
 .swiper-button-prev:hover svg .line-left {
   fill: config.$redcolor;
 }
+*/
 .swiper-button-prev .swiper-navigation-icon,
 .swiper-button-next .swiper-navigation-icon {
   display: none;
 }
 
+// Позиционирование и размеры кнопок
+.swiper-button-next,
+.swiper-button-prev {
+  top: -90px;
+  width: 124px;
+  height: 70px;
+}
+
+.swiper-button-next {
+  left: 55%;
+  right: auto;
+}
+
+.swiper-button-prev {
+  right: 55%;
+  left: auto;
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  content: "";
+  display: none;
+}
+
+// Позиционирование и размеры кнопок навигации Swiper
+.swiper-button-next,
+.swiper-button-prev {
+  top: -90px;
+  width: 124px;
+  height: 70px;
+  z-index: 10;
+}
+
+.swiper-button-next {
+  left: 55%;
+  right: auto;
+}
+
+.swiper-button-prev {
+  right: 55%;
+  left: auto;
+}
+
+// Позиционирование и размеры кнопок
+.swiper-button-next,
+.swiper-button-prev {
+  top: -90px;
+  width: 124px;
+  height: 70px;
+  z-index: 10;
+  
+  // Управляем цветом иконки через цвет текста!
+  color: config.$textcolor; 
+  transition: color 0.3s ease;
+}
+
+.swiper-button-next {
+  left: 55%;
+  right: auto;
+}
+
+.swiper-button-prev {
+  right: 55%;
+  left: auto;
+}
+
+// Позиционирование и размеры кнопок
+.swiper-button-next,
+.swiper-button-prev {
+  top: -90px;
+  width: 124px;
+  height: 70px;
+  z-index: 10;
+}
+
+.swiper-button-next {
+  left: 55%;
+  right: auto;
+}
+
+.swiper-button-prev {
+  right: 55%;
+  left: auto;
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  content: "" !important;
+  display: none !important;
+}
+
+.swiper-button-prev .swiper-navigation-icon,
+.swiper-button-next .swiper-navigation-icon {
+  display: none !important;
+}
+
+// Позиционирование и размеры кнопок
+.swiper-button-next,
+.swiper-button-prev {
+  top: -90px;
+  width: 124px;
+  height: 70px;
+  z-index: 10;
+  position: absolute;
+}
+
+.swiper-button-next {
+  left: 55%;
+  right: auto;
+}
+
+.swiper-button-prev {
+  right: 55%;
+  left: auto;
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  content: "" !important;
+  display: none !important;
+}
+
+.swiper-button-prev .swiper-navigation-icon,
+.swiper-button-next .swiper-navigation-icon {
+  display: none !important;
+}
+
+// Настройка контейнеров SVG и логика отображения
+.swiper-button-next svg,
+.swiper-button-prev svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transition: opacity 0.3s ease; // Обеспечивает красивое плавное затухание
+}
+
+// Зеркально разворачиваем обе левые стрелки
+.swiper-button-next svg {
+  transform: scaleX(-1);
+}
+
+// В обычном состоянии скрываем красную стрелку
+.swiper-button-next svg.svg-hover,
+.swiper-button-prev svg.svg-hover {
+  opacity: 0;
+}
+
+// -------------------------------------------------------------
+// ХОВЕР ЭФФЕКТ: Меняем прозрачность иконок местами
+// -------------------------------------------------------------
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  
+  // Коричневая стрелка плавно исчезает
+  svg.svg-normal {
+    opacity: 0;
+  }
+  
+  // Красная стрелка плавно появляется
+  svg.svg-hover {
+    opacity: 1;
+  }
+}
 
 // Special offer section
 .special-offer-section {

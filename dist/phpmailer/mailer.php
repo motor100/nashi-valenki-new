@@ -2,6 +2,7 @@
 
 use PHPMailer\PHPMailer\PHPMailer;
 
+
 if (isset($_POST["name"]) &&
    isset($_POST["phone"]) && 
    isset($_POST["checkbox-read"]) && 
@@ -12,6 +13,7 @@ if (isset($_POST["name"]) &&
     $checkbox_read = $_POST["checkbox-read"];
     $checkbox_agree = $_POST["checkbox-agree"];
 
+    require 'Exception.php';
     require 'PHPMailer.php';
     require 'SMTP.php';
     require 'config.php';

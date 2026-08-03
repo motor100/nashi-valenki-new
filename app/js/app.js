@@ -198,6 +198,26 @@ const callbackModalSubmitBtn = document.querySelector('#callback-modal-submit-bt
 const callbackForm = document.querySelector('#callback-form');
 const callbackSubmitBtn = document.querySelector('#callback-submit-btn');
 
+// Контроль активности кнопки бронирования по чекбоксам согласия
+const checkRead = document.querySelector('#checkbox-read-callback-modal');
+const checkAgree = document.querySelector('#checkbox-agree-callback-modal');
+const submitBookingBtn = document.querySelector('#callback-modal-submit-btn');
+
+if (checkRead && checkAgree && submitBookingBtn) {
+  const toggleSubmitState = () => {
+    // Кнопка разблокируется (disabled = false), только если ОБА чекбокса true
+    submitBookingBtn.disabled = !(checkRead.checked && checkAgree.checked);
+  };
+
+  // Вешаем слушатели событий изменения состояния
+  checkRead.addEventListener('change', toggleSubmitState);
+  checkAgree.addEventListener('change', toggleSubmitState);
+
+  // Вызываем функцию один раз при загрузке, чтобы кнопка изначально была заблокирована,
+  // если чекбоксы по умолчанию не отмечены браузером
+  toggleSubmitState();
+}
+
 function ajaxCallback(form) {
   if (!form) return false;
   const inputs = form.querySelectorAll('.input-field');

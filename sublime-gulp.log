@@ -42,3 +42,25 @@ TypeError [ERR_INVALID_ARG_TYPE]: The "cb" argument must be of type function. Re
 }
 
 Node.js v22.12.0
+
+
+08-03-2026 16:08:
+node:internal/errors:542
+      throw error;
+      ^
+
+TypeError [ERR_INVALID_ARG_TYPE]: The "cb" argument must be of type function. Received undefined
+    at makeCallback (node:fs:183:3)
+    at Object.unlink (node:fs:1928:14)
+    at requireGulp (/home/world/.config/sublime-text/Packages/Gulp/write_tasks_to_cache.js:30:12)
+    at Object.<anonymous> (/home/world/.config/sublime-text/Packages/Gulp/write_tasks_to_cache.js:83:12)
+    at Module._compile (node:internal/modules/cjs/loader:1871:14)
+    at Object..js (node:internal/modules/cjs/loader:2002:10)
+    at Module.load (node:internal/modules/cjs/loader:1594:32)
+    at Module._load (node:internal/modules/cjs/loader:1396:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5) {
+  code: 'ERR_INVALID_ARG_TYPE'
+}
+
+Node.js v24.18.0

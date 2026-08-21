@@ -143,6 +143,7 @@ function buildcopy() {
     'app/fonts/**/*',
     'app/pdf/**/*', // folder with pdf documents
     'app/phpmailer/**/*', // folder phpmailer
+    '!app/phpmailer/config.php', // Игнорировать конфиг при сборке dist
   ], { base: 'app/', encoding: false })
   .pipe(dest('dist'))
 }

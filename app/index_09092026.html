@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <title>Наши Валенки</title>
+  <meta name="description" content="Ресторан местной кухни 'Наши Валенки'. Уютно, традиционно, по-новому.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" sizes="any">
+  <link rel="preload" as="style" href="css/app.min.css">
+  <link rel="stylesheet" href="css/app.min.css">
+  <!-- <link rel="preconnect" href="https://fonts.googleapis.com"> -->
+  <!-- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> -->
+  <!-- <link href="https://fonts.googleapis.com/css2?family=Monomakh&display=swap" rel="stylesheet"> -->
+  <!-- <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300..400&display=swap" rel="stylesheet"> -->
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="container">
+      <div class="flex-container">
+        <div class="logo">
+          <a href="/" class="logo-link">
+            <svg class="logo-icon" aria-label="Ресторан Наши Валенки">
+              <use xlink:href="images/dist/sprite.svg#logo"></use>
+            </svg>
+          </a>
+        </div>
+        <nav class="valenki-menu hidden-mobile" aria-label="Главное меню">
+          <div class="valenki-menu-item">
+            <a href="#menu-section" class="valenki-menu-item__link">Меню</a>
+          </div>
+          <div class="valenki-menu-item">
+            <a href="#special-offer-section" class="valenki-menu-item__link">Банкеты</a>
+          </div>
+          <div class="valenki-menu-item">
+            <a href="#about-section" class="valenki-menu-item__link">О нас</a>
+          </div>
+          <div class="valenki-menu-item">
+            <a href="#contacts-section" class="valenki-menu-item__link">Контакты</a>
+          </div>
+        </nav>
+        <button type="button" class="header-booking-btn rr-btn js-callback-modal-btn">
+          <span class="header-booking-btn__text">Бронирование</span>
+          <svg class="rhomb-icon red-rhomb-icon">
+            <use xlink:href="images/dist/sprite.svg#booking-red-rhomb"></use>
+          </svg>
+        </button>
+        <div class="burger-menu hidden-desktop">
+          <svg class="burger-menu-icon">
+            <use xlink:href="images/dist/sprite.svg#burger-menu"></use>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+
+    <div class="main-section section">
+      <div class="container">
+        <h1 class="main-title">Валенки - Ресторан местной <br>кухни в Миассе</h1>
+        <div class="main-buttons">
+          <a href="#about-section" class="view-more-btn secondary-btn">
+            <span class="view-more-btn__text secondary-btn__text">Подробнее</span>
+            <svg class="rhomb-icon view-more-white-rhomb">
+              <use xlink:href="images/dist/sprite.svg#view-more-white-rhomb"></use>
+            </svg>
+          </a>
+          <button type="button" class="white-booking-btn rr-btn js-callback-modal-btn">
+            <span class="white-booking-btn__text">Забронировать стол</span>
+            <svg class="rhomb-icon red-rhomb-icon">
+              <use xlink:href="images/dist/sprite.svg#booking-red-rhomb"></use>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="color-filter"></div>
+    </div>
+
+    <div id="about-section" class="about-section section section-with-anchor">
+      <div class="container">
+        <div class="flex-container">
+          <div class="about-description">
+            <div class="upper-title">
+              <div class="upper-title__text">О Валенках</div>
+              <svg class="heart-icon">
+                <use xlink:href="images/dist/sprite.svg#heart"></use>
+              </svg>
+            </div>
+            <h2 class="section-title">Больше, чем просто ресторан</h2>
+            <div class="description-text">
+              <p>Добро пожаловать в Наши Валенки</p>
+              <p>Здесь пахнет домашним хлебом, травами с местных лугов и чем‑то неуловимо родным — тем, что мы называем «вкус детства».</p>
+              <p>Местная кухня — это не скучно и не архаично. Это живая традиция, которая развивается, удивляя и радуя. Наш шеф‑повар, выросший на этих землях, берёт проверенные временем рецепты и наполняет их новым смыслом.</p>
+              <p>Что вас ждёт у нас:</p>
+              <ul>
+                <li>блюда, которые напоминают о бабушкиных угощениях, но поданы с современной эстетикой;</li>
+                <li>продукты с ближайших ферм — свежайшие, честные, настоящие;</li>
+                <li>атмосфера тепла и гостеприимства, в которой хочется задержаться подольше;</li>
+                <li>меню, меняющееся в такт временам года.</li>
+              </ul>
+              <p>Приходите всей семьёй или на встречу с друзьями — мы уже готовим что‑то особенное для вас.</p>
+            </div>
+            <!-- 
+            <div class="description-advantages">
+              <div class="description-advantages-item">
+                <div class="description-advantages-item__number">18+</div>
+                <div class="description-advantages-item__text">авторских блюд</div>
+              </div>
+              <div class="description-advantages-item">
+                <div class="description-advantages-item__number">18+</div>
+                <div class="description-advantages-item__text">авторских блюд</div>
+              </div>
+              <div class="description-advantages-item">
+                <div class="description-advantages-item__number">18+</div>
+                <div class="description-advantages-item__text">авторских блюд</div>
+              </div>
+              <div class="description-advantages-item">
+                <div class="description-advantages-item__number">18+</div>
+                <div class="description-advantages-item__text">авторских блюд</div>
+              </div>
+            </div>
+             -->
+          </div>
+          <div class="about-gallery">
+            <div class="flex-container">
+              <div class="about-gallery-item about-gallery-item-wide">
+                <img src="/images/dist/about-gallery1.jpg" alt="">
+              </div>
+              <div class="about-gallery-item about-gallery-item-narrow">
+                <img src="/images/dist/about-gallery2.jpg" alt="">
+              </div>
+            </div>
+            <div class="flex-container">
+              <div class="about-gallery-item about-gallery-item-narrow">
+                <img src="/images/dist/about-gallery3.jpg" alt="">
+              </div>
+              <div class="about-gallery-item about-gallery-item-wide">
+                <img src="/images/dist/about-gallery4.jpg" alt="">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="menu-section" class="menu-section section section-with-anchor">
+      <div class="red-rhombs-vertikal-line hidden-mobile">
+        <div class="container">
+          <div class="position-relative">
+            <img src="/images/red-rhombs-vertikal-line.png" class="red-rhombs-vertikal-line__image" alt="">
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <h2 class="section-title">Наше аппетитное меню<br>и кухня</h2>
+        <div class="flex-container hidden-mobile">
+          <article class="menu-item">
+            <div class="menu-item__image">
+              <img src="/images/dist/menu1.jpg" alt="">
+            </div>
+            <div class="menu-item__content">
+              <div class="menu-item__title">Основное меню</div>
+              <a href="#menu-details-link" class="menu-btn stretched-link">
+                <span class="menu-btn__text">Подробнее</span>
+                <svg class="menu-item-icon">
+                  <use xlink:href="images/dist/sprite.svg#menu-item-rhomb"></use>
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item__image">
+              <img src="/images/dist/menu2.jpg" alt="">
+            </div>
+            <div class="menu-item__content">
+              <div class="menu-item__title">Праздничное меню</div>
+              <a href="#menu-details-link" class="menu-btn stretched-link">
+                <span class="menu-btn__text">Подробнее</span>
+                <svg class="menu-item-icon">
+                  <use xlink:href="images/dist/sprite.svg#menu-item-rhomb"></use>
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item__image">
+              <img src="/images/dist/menu3.jpg" alt="">
+            </div>
+            <div class="menu-item__content">
+              <div class="menu-item__title">Бизнес-ланчи</div>
+              <a href="#menu-details-link" class="menu-btn stretched-link">
+                <span class="menu-btn__text">Подробнее</span>
+                <svg class="menu-item-icon">
+                  <use xlink:href="images/dist/sprite.svg#menu-item-rhomb"></use>
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item__image">
+              <img src="/images/dist/menu4.jpg" alt="">
+            </div>
+            <div class="menu-item__content">
+              <div class="menu-item__title">Десерты</div>
+              <a href="#menu-details-link" class="menu-btn stretched-link">
+                <span class="menu-btn__text">Подробнее</span>
+                <svg class="menu-item-icon">
+                  <use xlink:href="images/dist/sprite.svg#menu-item-rhomb"></use>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="menu-section-slider hidden-desktop">
+          <div class="swiper-button-next">
+            <svg class="svg-icon svg-normal">
+              <use xlink:href="images/dist/sprite.svg#swiper-arrow"></use>
+            </svg>
+            <svg class="svg-icon svg-hover">
+              <use xlink:href="images/dist/sprite.svg#swiper-arrow-hover"></use>
+            </svg>            
+          </div>
+          <div class="swiper-button-prev">
+            <svg class="svg-icon svg-normal">
+              <use xlink:href="images/dist/sprite.svg#swiper-arrow"></use>
+            </svg>
+            <svg class="svg-icon svg-hover">
+              <use xlink:href="images/dist/sprite.svg#swiper-arrow-hover"></use>
+            </svg>
+          </div>
+          <div class="menu-slider swiper">
+            <div class="swiper-wrapper">
+              <div class="menu-item swiper-slide">
+                <div class="menu-item__image">
+                  <img src="/images/dist/menu1.jpg" alt="">
+                </div>
+                <div class="menu-item__content">
+                  <div class="menu-item__title">Основное меню</div>
+                  <a href="#menu-details-link" class="menu-btn stretched-link">
+                    <span class="menu-btn__text">Подробнее</span>
+                    <svg class="menu-item-icon">
+                      <use xlink:href="images/dist/sprite.svg#menu-item-rhomb"></use>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div class="menu-item swiper-slide">
+                <div class="menu-item__image">
+                  <img src="/images/dist/menu2.jpg" alt="">
+                </div>
+                <div class="menu-item__content">
+                  <div class="menu-item__title">Праздничное меню</div>
+                  <a href="#menu-details-link" class="menu-btn stretched-link">
+                    <span class="menu-btn__text">Подробнее</span>
+                    <svg class="menu-item-icon">
+                      <use xlink:href="images/dist/sprite.svg#menu-item-rhomb"></use>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div class="menu-item swiper-slide">
+                <div class="menu-item__image">
+                  <img src="/images/dist/menu3.jpg" alt="">
+                </div>
+                <div class="menu-item__content">
+                  <div class="menu-item__title">Бизнес-ланчи</div>
+                  <a href="#menu-details-link" class="menu-btn stretched-link">
+                    <span class="menu-btn__text">Подробнее</span>
+                    <svg class="menu-item-icon">
+                      <use xlink:href="images/dist/sprite.svg#menu-item-rhomb"></use>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div class="menu-item swiper-slide">
+                <div class="menu-item__image">
+                  <img src="/images/dist/menu4.jpg" alt="">
+                </div>
+                <div class="menu-item__content">
+                  <div class="menu-item__title">Десерты</div>
+                  <a href="#menu-details-link" class="menu-btn stretched-link">
+                    <span class="menu-btn__text">Подробнее</span>
+                    <svg class="menu-item-icon">
+                      <use xlink:href="images/dist/sprite.svg#menu-item-rhomb"></use>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>      
+
+      </div>
+      <div class="bg-big-rhomb">
+        <img src="/images/dist/about-big-rhomb.png" alt="">
+      </div>
+    </div>
+
+    <div class="app-section section">
+      <div class="container">
+        <h2 class="section-title">Наши Валенки к вам домой (приложение)</h2>
+        <div class="white-block"></div>
+      </div>
+    </div>
+
+    <div class="booking-section section">
+      <div class="container">
+        <div class="white-frame">
+          <div class="flex-container">
+            <div class="title-wrapper">
+              <div class="booking-section-title">Идеальный вечер начинается в «Валенках»</div>
+              <div class="booking-section-description">Для романтических свиданий, теплых встреч с друзьями или семейных ужинов. Забронируйте любимый столик онлайн за пару кликов.</div>
+            </div>
+            <button type="button" class="white-booking-btn rr-btn js-callback-modal-btn">
+              <span class="white-booking-btn__text">Забронировать стол</span>
+              <svg class="rhomb-icon red-rhomb-icon">
+                <use xlink:href="images/dist/sprite.svg#booking-red-rhomb"></use>
+              </svg>              
+            </button>
+          </div>
+          <div class="rhombs-line-top-bg">
+            <img src="/images/dist/rhombs-line-top-bg.png" alt="">
+          </div>
+          <div class="rhombs-line-bottom-bg">
+            <img src="/images/dist/rhombs-line-bottom-bg.png" alt="">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="interior-section section">
+      <div class="container">
+        <h2 class="section-title">Интерьер ресторана Валенки</h2>
+        <div class="interior-section-slider">
+          <div class="swiper-button-next">
+            <svg class="svg-icon svg-normal">
+              <use xlink:href="images/dist/sprite.svg#swiper-arrow"></use>
+            </svg>
+            <svg class="svg-icon svg-hover">
+              <use xlink:href="images/dist/sprite.svg#swiper-arrow-hover"></use>
+            </svg>
+          </div>
+          <div class="swiper-button-prev">
+            <svg class="svg-icon svg-normal">
+              <use xlink:href="images/dist/sprite.svg#swiper-arrow"></use>
+            </svg>
+            <svg class="svg-icon svg-hover">
+              <use xlink:href="images/dist/sprite.svg#swiper-arrow-hover"></use>
+            </svg>
+          </div>          
+          <div class="interior-slider swiper">
+            <div class="swiper-wrapper">
+              <div class="interior-slider-item swiper-slide">
+                <img src="/images/dist/interior-slide1.jpg" alt="">
+              </div>
+              <div class="interior-slider-item swiper-slide">
+                <img src="/images/dist/interior-slide2.jpg" alt="">
+              </div>
+              <div class="interior-slider-item swiper-slide">
+                <img src="/images/dist/interior-slide3.jpg" alt="">
+              </div>
+              <div class="interior-slider-item swiper-slide">
+                <img src="/images/dist/interior-slide4.jpg" alt="">
+              </div>
+              <div class="interior-slider-item swiper-slide">
+                <img src="/images/dist/interior-slide1.jpg" alt="">
+              </div>
+              <div class="interior-slider-item swiper-slide">
+                <img src="/images/dist/interior-slide2.jpg" alt="">
+              </div>
+              <div class="interior-slider-item swiper-slide">
+                <img src="/images/dist/interior-slide3.jpg" alt="">
+              </div>
+              <div class="interior-slider-item swiper-slide">
+                <img src="/images/dist/interior-slide4.jpg" alt="">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="special-offer-section" class="special-offer-section section section-with-anchor">
+      <div class="container">
+        <div class="white-frame">
+          <h2 class="section-title">Специальные <span class="red-color">предложения</span> для наших гостей</h2>
+          <div class="special-offer-description">Мы подготовили для вас особые предложения</div>
+
+            <div class="special-offer-item special-offer-item-blue special-offer-item-wide js-special-offer-item">
+              <div class="special-offer-wide-flex-container">
+
+                <div class="section-title hidden-desktop"><span class="red-color">Музыкальные пятницы в «Валенках»</span></div>
+                <div class="special-offer-accordeon">
+                  <div class="special-offer-item__day">Каждую пятницу</div>
+                  <div class="special-offer-item__time">Начало в 20:00</div>
+                  <div class="section-title hidden-mobile"><span class="red-color">Музыкальные пятницы в «Валенках»</span></div>
+
+                  <div class="special-offer-item__location">Место: Основной зал</div>
+                  <div class="special-offer-item__enter">Вход свободный, требуется предварительная запись.</div>
+                  <div class="special-offer-text hidden-desktop">- Акустические вечера при свечах.<br>- Современные хиты и душевные романсы в живом исполнении.<br>- Идеальный фон для ужина с любимыми.</div>
+                </div>
+
+                <div class="special-offer-text hidden-mobile">- Акустические вечера при свечах.<br>- Современные хиты и душевные романсы в живом исполнении.<br>- Идеальный фон для ужина с любимыми.</div>
+
+                <button type="button" class="white-booking-btn rr-btn special-offer-accordeon-btn">
+                  <span class="white-booking-btn__text">Подробнее</span>
+                  <!-- <svg class="svg-icon"> -->
+                  <svg class="rhomb-icon red-rhomb-icon">
+                    <use xlink:href="images/dist/sprite.svg#booking-red-rhomb"></use>
+                  </svg>
+                </button>
+              </div>
+
+              <div class="rhombs-line-top-bg">
+                <img src="/images/dist/rhombs-line-top-bg.png" alt="">
+              </div>
+              <div class="rhombs-line-bottom-bg">
+                <img src="/images/dist/rhombs-line-bottom-bg.png" alt="">
+              </div>
+            </div>
+            <div class="flex-container">
+
+              <div class="special-offer-item special-offer-item-blue special-offer-item-narrow js-special-offer-item">
+
+                <div class="special-offer-item__title hidden-desktop"><span class="red-color">Традиционное чаепитие<br> у самовара</span></div>
+
+                <div class="special-offer-accordeon">
+                  <div class="special-offer-item__day">Ежедневно</div>
+                  <div class="special-offer-item__time">с 15:00 до 18:00</div>
+                  <div class="special-offer-item-flex-container">
+                    <div class="special-offer-item__title hidden-mobile"><span class="red-color">Традиционное чаепитие<br> у самовара</span></div>
+                    <div class="special-offer-item__price">Всего 1200р<br> на двоих</div>
+                  </div>
+                  <div class="special-offer-item__text">Приглашаем на неспешные беседы! Безлимитный чай из настоящего самовара, домашние блинчики, фермерский мед и варенье из шишек.</div>
+                </div>
+
+                <button type="button" class="white-booking-btn rr-btn special-offer-accordeon-btn">
+                  <span class="white-booking-btn__text">Подробнее</span>
+                  <!-- <svg class="svg-icon"> -->
+                  <svg class="rhomb-icon red-rhomb-icon">
+                    <use xlink:href="images/dist/sprite.svg#booking-red-rhomb"></use>
+                  </svg>
+                </button>
+                <div class="rhombs-line-top-bg">
+                  <img src="/images/dist/rhombs-line-top-bg.png" alt="">
+                </div>
+                <div class="rhombs-line-bottom-bg">
+                  <img src="/images/dist/rhombs-line-bottom-bg.png" alt="">
+                </div>
+              </div>
+
+              <div class="special-offer-item special-offer-item-red special-offer-item-narrow js-special-offer-item">
+
+                <div class="special-offer-item__title hidden-desktop"><span class="red-color">Деловые обеды <br>по-купечески</span></div>
+                <div class="special-offer-accordeon">
+                  <div class="special-offer-item__day">По будням</div>
+                  <div class="special-offer-item-flex-container">
+                    <div class="special-offer-item__title hidden-mobile"><span class="red-color">Деловые обеды <br>по-купечески</span></div>
+                    <div class="special-offer-item__price">Скидка 20% <span class="small-text">на все основное меню</span></div>
+                  </div>
+                  <div class="special-offer-item__text">Проведите деловую встречу или просто отдохните в середине рабочего дня. Быстрая подача, безупречный вкус и тихая атмосфера.</div>
+                </div>
+
+                <button type="button" class="white-booking-btn rr-btn special-offer-accordeon-btn">
+                  <span class="white-booking-btn__text">Подробнее</span>
+                  <!-- <svg class="svg-icon"> -->
+                  <svg class="rhomb-icon red-rhomb-icon">
+                    <use xlink:href="images/dist/sprite.svg#booking-red-rhomb"></use>
+                  </svg>
+                </button>
+                <div class="rhombs-line-vertikal-bg">
+                  <img src="/images/dist/rhombs-line-vertikal-bg.png" alt="">
+                </div>
+              </div>
+
+            </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div id="contacts-section" class="contacts-section section section-with-anchor">
+      <div class="container">
+        <div class="flex-container">
+          <div class="contacts">
+            <div class="upper-title">
+              <div class="upper-title__text">Валенки</div>
+              <svg class="heart-icon">
+                <use xlink:href="images/dist/sprite.svg#heart"></use>
+              </svg>
+            </div>
+            <h2 class="section-title">Мы ждём вас</h2>
+            <div class="contacts-flex-container">
+              <div class="contacts-item">
+                <div class="contacts-item__title">Адрес</div>
+                <div class="contacts-item__text">Миасс, пр. Октября 26</div>
+              </div>
+              <div class="contacts-item">
+                <div class="contacts-item__title">Телефон</div>
+                <a href="tel:+7900024242" class="contacts-item__text">+7 (900) 024-24-28</a>
+              </div>
+              <div class="contacts-item">
+                <div class="contacts-item__title">Режим работы</div>
+                <div class="contacts-item__text">Будни: 07:30-22:00<br>Выходные: 10:00-23:00</div>
+              </div>
+            </div>
+            <button type="button" class="red-booking-btn js-callback-modal-btn">
+              <span class="red-booking-btn__text">Забронировать стол</span>
+              <svg class="rhomb-icon">
+                <use xlink:href="images/dist/sprite.svg#white-rhomb"></use>
+              </svg>
+            </button>
+          </div>
+          <div class="map hidden-mobile">
+            <script async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3Acf968e3aeb17f08a843bd976e49084cef1066068817200fde22460e70c8ec25f&amp;width=100%25&amp;height=100%25&amp;lang=ru_RU&amp;scroll=true"></script>
+          </div>
+          <div class="routes hidden-desktop">
+            <a href="https://yandex.ru/maps/11212/miass/?ll=60.148742%2C55.141469&mode=routes&rtext=~55.141619%2C60.148450&rtt=auto&ruri=~&z=18.34" class="white-booking-btn rr-btn" target="_blank">
+              <span class="white-booking-btn__text">Маршрут в Яндекс</span>
+              <svg class="rhomb-icon red-rhomb-icon">
+                <use xlink:href="images/dist/sprite.svg#booking-red-rhomb"></use>
+              </svg>
+            </a>
+            <a href="https://2gis.ru/miass/directions/points/%7C60.148461%2C55.141582%3B12244797142080961?m=60.148076%2C55.141635%2F18.36" class="white-booking-btn rr-btn" target="_blank">
+              <span class="white-booking-btn__text">Маршрут в 2ГИС</span>
+              <svg class="rhomb-icon red-rhomb-icon">
+                <use xlink:href="images/dist/sprite.svg#booking-red-rhomb"></use>
+              </svg>
+            </a>
+            <a href="https://www.google.ru/maps/dir//%D0%BF%D1%80.+%D0%9E%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F,+26,+%D0%9C%D0%B8%D0%B0%D1%81%D1%81,+%D0%A7%D0%B5%D0%BB%D1%8F%D0%B1%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F+%D0%BE%D0%B1%D0%BB.,+456318/@55.1412905,60.1480704,18.25z/data=!4m8!4m7!1m0!1m5!1m1!1s0x43c516e8a74f4e1b:0x51a9a1fec3d52d86!2m2!1d60.1483926!2d55.1415966?hl=ru&entry=ttu&g_ep=EgoyMDI2MDQxMi4wIKXMDSoASAFQAw%3D%3D" class="white-booking-btn rr-btn" target="_blank">
+              <span class="white-booking-btn__text">Маршрут в Google</span>
+              <svg class="rhomb-icon red-rhomb-icon">
+                <use xlink:href="images/dist/sprite.svg#booking-red-rhomb"></use>
+              </svg>
+            </a>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    <div class="red-rhombs-line"></div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-logo footer-item">
+      <svg class="logo-icon">
+        <use xlink:href="images/dist/sprite.svg#logo-big"></use>
+      </svg>
+    </div>
+    <div class="valenki-menu footer-item">
+      <div class="valenki-menu-item">
+        <a href="#menu-section" class="valenki-menu-item__link">Меню</a>
+      </div>
+      <div class="valenki-menu-item">
+        <a href="#special-offer-section" class="valenki-menu-item__link">Банкеты</a>
+      </div>
+      <div class="valenki-menu-item">
+        <a href="#about-section" class="valenki-menu-item__link">О нас</a>
+      </div>
+      <div class="valenki-menu-item">
+        <a href="#contacts-section" class="valenki-menu-item__link">Контакты</a>
+      </div>
+    </div>
+    <div class="footer-social footer-item">
+      <a href="#" class="footer-social-item" aria-label="Мы ВКонтакте">
+        <svg class="social-icon">
+          <use xlink:href="images/dist/sprite.svg#vk"></use>
+        </svg>
+      </a>
+      <a href="#" class="footer-social-item" aria-label="Мы в Telegram">
+        <svg class="social-icon">
+          <use xlink:href="images/dist/sprite.svg#tg"></use>
+        </svg>
+      </a>
+    </div>
+    <div class="footer-required footer-item">
+      <div class="container">
+        <div class="flex-container">
+          <div class="footer-content-item">
+            <a href="pdf/politika-obrabotki-personalnyh-dannyh.pdf" class="privacy-policy" target="_blank" rel="nofollow">Политика обработки персональных данных</a>
+          </div>
+          <div class="footer-content-item footer-content-item-last">
+            <a href="pdf/soglasie-na-obrabotku-personalnyh-dannyh.pdf" class="privacy-policy" target="_blank" rel="nofollow">Согласие на обработку персональных данных</a>
+          </div>
+          <div class="footer-content-item footer-content-item-last">
+            <a href="pdf/soglasie-na-poluchenie-reklamnyh-materialov.pdf" class="privacy-policy" target="_blank" rel="nofollow">Согласие на получение рекламных материалов</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-authors footer-item">
+      <div class="container">
+        <div class="flex-container">
+          <div class="copyright-item">© <span id="current-year"></span> ИП Варнавин А.С. ИНН 741521183053 </div>
+          <div class="authors">
+            <div class="author">
+              <a href="https://nhfuture.ru/" target="_blank">Дизайн: Мастерская Замашных</a>
+            </div>
+            <div class="author">
+              <a href="https://vk.ru/es.dmitriev" target="_blank">Поддержка: Button</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="blue-rhombs-line"></div>
+  </footer>
+
+  <div class="bottom-menu">
+    <div class="flex-container">
+      <button type="button" class="red-booking-btn">
+        <span class="red-booking-btn__text">Заказать</span>
+      </button>
+      <button type="button" class="white-booking-btn js-callback-modal-btn">
+        <span class="white-booking-btn__text">Забронировать</span>    
+      </button>
+      <div class="burger-menu">
+        <svg class="burger-menu-icon">
+          <use xlink:href="images/dist/sprite.svg#burger-menu"></use>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <nav class="mobile-menu" aria-label="Мобильное меню">
+    <div class="container">
+      <div class="flex-container">
+        <div class="logo">
+          <svg class="logo-icon">
+            <use xlink:href="images/dist/sprite.svg#logo"></use>
+          </svg>
+        </div>
+        <div class="menu-close">
+          <svg class="menu-close-icon">
+            <use xlink:href="images/dist/sprite.svg#close"></use>
+          </svg>
+        </div>
+      </div>      
+
+      <div class="valenki-menu">
+        <div class="valenki-menu-item">
+          <a href="#menu-section" class="valenki-menu-item__link">Меню</a>
+        </div>
+        <div class="valenki-menu-item">
+          <a href="#special-offer-section" class="valenki-menu-item__link">Банкеты</a>
+        </div>
+        <div class="valenki-menu-item">
+          <a href="#about-section" class="valenki-menu-item__link">О нас</a>
+        </div>
+        <div class="valenki-menu-item">
+          <a href="#contacts-section" class="valenki-menu-item__link">Контакты</a>
+        </div>
+      </div>
+
+      <div class="contacts-section">
+        <div class="contacts-flex-container">
+          <div class="contacts-item">
+            <div class="contacts-item__title">Адрес</div>
+            <div class="contacts-item__text">Миасс, пр. Октября 26</div>
+          </div>
+          <div class="contacts-item">
+            <div class="contacts-item__title">Телефон</div>
+            <a href="tel:+7900024242" class="contacts-item__text">+7 (900) 024-24-28</a>
+          </div>
+          <div class="contacts-item">
+            <div class="contacts-item__title">Режим работы</div>
+            <div class="contacts-item__text">Будни: 07:30-22:00<br>Выходные: 10:00-23:00</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="socials">
+        <a href="#" class="social-item">
+          <svg class="social-icon">
+            <use xlink:href="images/dist/sprite.svg#vk"></use>
+          </svg>
+        </a>
+        <a href="#" class="social-item">
+          <svg class="social-icon">
+            <use xlink:href="images/dist/sprite.svg#tg"></use>
+          </svg>
+        </a>
+      </div>
+
+    </div>
+  </nav>
+
+  <div id="cookie_note" class="we-use-cookie">
+    <div class="we-use-cookie-wrapper">
+      <div class="we-use-cookie-text">Мы используем файлы cookie и сервисы веб-аналитики (Яндекс Метрика, Яндекс Карты) для анализа производительности сайта, улучшения пользовательского опыта и обеспечения безопасности. Нажимая «Принять» вы соглашаетесь с нашей <a href="pdf/politika-obrabotki-personalnyh-dannyh.pdf" target="_blank">Политикой обработки персональных данных</a>.</div>
+      <div class="we-use-cookie-buttons">
+        <button type="button" id="cookie_accept" class="we-use-cookie-close we-use-cookie-close-accept">
+          <span class="we-use-cookie-close__text">Принять</span>
+          <svg class="svg-icon">
+            <use xlink:href="images/dist/sprite.svg#white-rhomb"></use>
+          </svg>
+        </button>
+        <button type="button" id="cookie_dont_accept" class="we-use-cookie-close we-use-cookie-close-dont-accept">
+          <span class="we-use-cookie-close__text">Отклонить</span>
+          <svg class="svg-icon">
+            <use xlink:href="images/dist/sprite.svg#blue-rhomb"></use>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="callback-modal" class="modal-window callback-modal">
+    <div class="modal-wrapper">
+      <div class="modal-area">
+        <div class="modal-close">
+          <svg class="svg-icon">
+            <use xlink:href="images/dist/sprite.svg#close"></use>
+          </svg>
+        </div>
+        <div class="upper-title">
+          <div class="upper-title__text">Валенки</div>
+          <svg class="svg-icon">
+            <use xlink:href="images/dist/sprite.svg#heart"></use>
+          </svg>
+        </div>
+        <div class="modal-title section-title">Бронь столика в Валенках</div>        
+        <form id="callback-modal-form" class="form">
+          <div class="flex-container">
+            <div class="form-group">
+              <label for="name-callback-modal" class="label">Ваше имя</label>
+              <input type="text" name="name" id="name-callback-modal" class="input-field js-required-name" required minlength="3" maxlength="25" autocomplete="on">
+            </div>
+            <div class="form-group">
+              <label for="phone-callback-modal" class="label">Ваш номер телефона</label>
+              <input type="text" name="phone" id="phone-callback-modal" class="input-field js-required-phone js-input-phone-mask" required size="18" placeholder="+7 (000) 000 00 00" autocomplete="on">
+            </div>
+          </div>
+          <div class="agreement-text">
+            <input type="checkbox" name="checkbox-read" class="custom-checkbox js-required-checkbox" id="checkbox-read-callback-modal" required>
+            <label for="checkbox-read-callback-modal" class="custom-checkbox-label"></label>
+            <span class="checkbox-text">Ознакомлен с <a href="pdf/politika-obrabotki-personalnyh-dannyh.pdf" class="privacy-policy-link" target="_blank">политикой конфиденциальности</a></span>
+          </div>
+          <div class="agreement-text">
+            <input type="checkbox" name="checkbox-agree" class="custom-checkbox js-required-checkbox" id="checkbox-agree-callback-modal" required>
+            <label for="checkbox-agree-callback-modal" class="custom-checkbox-label"></label>
+            <span class="checkbox-text">Согласен на <a href="pdf/soglasie-na-obrabotku-personalnyh-dannyh.pdf" class="agreement-link" target="_blank">обработку персональных данных</a></span>
+          </div>
+          <div class="agreement-text">
+            <input type="checkbox" name="checkbox-advertise" class="custom-checkbox" id="checkbox-advertise-callback-modal" checked>
+            <label for="checkbox-advertise-callback-modal" class="custom-checkbox-label"></label>
+            <span class="checkbox-text">Согласен на <a href="pdf/soglasie-na-poluchenie-reklamnyh-materialov.pdf" class="agreement-link" target="_blank">получение рекламных материалов</a></span>
+          </div>
+          <button type="button" id="callback-modal-submit-btn" class="modal-submit-btn red-booking-btn">
+            <span class="red-booking-btn__text">Забронировать стол</span>
+            <svg class="svg-icon">
+              <use xlink:href="images/dist/sprite.svg#white-rhomb"></use>
+            </svg>
+          </button>
+        </form>
+        <div class="modal-rhombs">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.min.js"></script>
+</body>
+</html>
